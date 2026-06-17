@@ -1,0 +1,3 @@
+line1 ascii
+em–dash and ₹ and ’ and → arrow
+last line no newline issue

@@ -1,0 +1,133 @@
+/* Elitia design tokens — single source of truth (docs/standards/design-system.md).
+   Rule 5: no hardcoded colors anywhere else in the codebase.
+   Tuned to the "Master Data Validator" taste: dense, enterprise, dark navy sidebar,
+   warm-gray canvas, saturated indigo primary, tight 6px geometry. */
+
+:root {
+  /* Brand ramp — saturated indigo/blue (Validator primary #1e40af) */
+  --brand-700: #1e3a8a;
+  --brand-600: #1e40af;
+  --brand-500: #1d4ed8;
+  --brand-400: #3b82f6;
+  --brand-200: #bfdbfe;
+  --brand-50: #eff6ff;
+
+  /* Neutral ramp (slate) */
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+
+  /* Chart palette (categorical, max 8 series) */
+  --chart-1: #1e40af;
+  --chart-2: #3b82f6;
+  --chart-3: #e8a33d;
+  --chart-4: #0f766e;
+  --chart-5: #6d28d9;
+  --chart-6: #dc2626;
+  --chart-7: #64748b;
+  --chart-8: #0e7490;
+
+  /* Semantic — light theme */
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --surface-3: #fafbfc;          /* card-header / table-head wash */
+  --skeleton-sheen: rgba(15, 23, 42, 0.09);   /* moving highlight on loading skeletons */
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --brand: var(--brand-600);
+  --brand-strong: var(--brand-700);
+  --brand-soft: var(--brand-50);
+  --accent-ice: var(--brand-200);
+  --accent-teal: #14b8a6;
+  --accent-teal-2: #0f766e;
+  --success: #047857;
+  --success-soft: #ecfdf5;
+  --warn: #b45309;
+  --warn-soft: #fffbeb;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --info: #1d4ed8;
+  --info-soft: #eff6ff;
+  --special: #6d28d9;
+  --special-soft: #faf5ff;
+
+  /* Dark navy sidebar — theme-independent (stays dark in light AND dark mode) */
+  --sidebar-bg: #0b1220;
+  --sidebar-bg-2: #1e293b;
+  --sidebar-border: #1e293b;
+  --sidebar-fg: #cbd5e1;
+  --sidebar-fg-strong: #f1f5f9;
+  --sidebar-muted: #64748b;
+  --sidebar-active-bg: #1e40af;
+  --sidebar-active-fg: #ffffff;
+
+  /* Tooltip is dark in BOTH themes (signature contrast pop) */
+  --tooltip-bg: #0b1220;
+  --tooltip-border: rgba(59, 130, 246, 0.28);
+  --tooltip-text: #f1f5f9;
+  --tooltip-text-2: #94a3b8;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 3px 8px rgba(15, 23, 42, 0.06);
+  --shadow-raise: 0 8px 20px rgba(15, 23, 42, 0.13), 0 2px 6px rgba(15, 23, 42, 0.08);
+  --shadow-pop: 0 12px 32px rgba(15, 23, 42, 0.14);
+  --shadow-modal: 0 24px 64px rgba(15, 23, 42, 0.2);
+
+  --radius-card: 6px;
+  --radius-input: 5px;
+  --radius-pill: 3px;
+
+  --ease-brand: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-hover: 120ms;
+  --dur-panel: 220ms;
+}
+
+.dark {
+  --bg: #0b1220;
+  --surface: #111b2c;
+  --surface-2: #16233a;
+  --surface-3: #16233a;
+  --skeleton-sheen: rgba(148, 163, 184, 0.16);   /* moving highlight on loading skeletons */
+  --border: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.26);
+  --text: #f1f5f9;
+  --text-2: #b6c2d4;
+  --text-3: #8595a9;
+  --brand: var(--brand-400);
+  --brand-strong: var(--brand-200);
+  --brand-soft: rgba(30, 64, 175, 0.18);
+  --success: #34c98a;
+  --success-soft: rgba(4, 120, 87, 0.2);
+  --warn: #e8a33d;
+  --warn-soft: rgba(180, 83, 9, 0.2);
+  --danger: #ef6f5e;
+  --danger-soft: rgba(185, 28, 28, 0.22);
+  --info: #3b82f6;
+  --info-soft: rgba(30, 64, 175, 0.2);
+  --special: #a78bfa;
+  --special-soft: rgba(109, 40, 217, 0.2);
+
+  --chart-1: #3b82f6;
+  --chart-2: #60a5fa;
+  --chart-3: #eebb66;
+  --chart-4: #2dd4bf;
+  --chart-5: #a78bfa;
+  --chart-6: #f87171;
+  --chart-7: #93a1b3;
+  --chart-8: #22d3ee;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 3px 10px rgba(0, 0, 0, 0.45);
+  --shadow-raise: 0 10px 24px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-pop: 0 14px 36px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.6);
+}
